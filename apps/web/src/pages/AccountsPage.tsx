@@ -1130,7 +1130,7 @@ export function AccountsPage() {
                         onClick={() => openAccountModal(account)}
                       >
                         <span className="sr-only">Editar</span>
-                        <Plus className="h-4 w-4 rotate-45" />
+                        <Pencil className="h-4 w-4" />
                       </Button>
                       <Button
                         variant="ghost"
@@ -1139,7 +1139,7 @@ export function AccountsPage() {
                         onClick={() => void handleDeleteAccount(account.id)}
                       >
                         <span className="sr-only">Eliminar</span>
-                        <Plus className="h-4 w-4 rotate-45" />
+                        <X className="h-4 w-4" />
                       </Button>
                     </div>
                   </div>

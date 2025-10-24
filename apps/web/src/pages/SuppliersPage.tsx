@@ -176,17 +176,7 @@ export function SuppliersPage() {
     setIsModalOpen(true);
   };
 
-  const handlePaySupplier = (_supplier: any) => {
-    // TODO: Implement supplier payment functionality  
-    // This could open a payment modal
-    alert('Funcionalidad de pago en desarrollo');
-  };
-
-  const handleViewSupplier = (_supplier: any) => {
-    // TODO: Implement supplier view functionality
-    // This could show supplier details in a modal
-    alert('Vista detallada en desarrollo');
-  };
+  // TODO: Implementar handlePaySupplier y handleViewSupplier cuando estén listos los modales
 
   const handleInputChange = (field: keyof SupplierFormData, value: string | number | boolean) => {
     setFormData(prev => ({ ...prev, [field]: value }));
@@ -379,30 +369,15 @@ export function SuppliersPage() {
                       </StatusBadge>
                     </td>
                     <td className="px-4 py-4 whitespace-nowrap text-right text-sm font-medium min-w-[250px] w-[250px]">
-                      <Button 
-                        variant="ghost" 
-                        size="sm" 
+                      <Button
+                        variant="ghost"
+                        size="sm"
                         className="text-blue-600 hover:text-blue-900 mr-2"
                         onClick={() => handleEditSupplier(supplier)}
                       >
                         Editar
                       </Button>
-                      <Button 
-                        variant="ghost" 
-                        size="sm" 
-                        className="text-green-600 hover:text-green-900 mr-2"
-                        onClick={() => handlePaySupplier(supplier)}
-                      >
-                        Pagar
-                      </Button>
-                      <Button 
-                        variant="ghost" 
-                        size="sm" 
-                        className="text-gray-600 hover:text-gray-900"
-                        onClick={() => handleViewSupplier(supplier)}
-                      >
-                        Ver
-                      </Button>
+                      {/* TODO: Implementar botones Pagar y Ver cuando estén listos los modales */}
                     </td>
                   </tr>
                 ))}
